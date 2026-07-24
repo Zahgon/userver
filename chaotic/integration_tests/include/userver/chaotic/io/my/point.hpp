@@ -11,27 +11,16 @@ struct Point {
     double lat;
 };
 
-inline bool operator==(const Point& a, const Point& b) noexcept { return a.lon == b.lon && a.lat == b.lat; }
+inline bool operator==(const Point& a, const Point& b) noexcept { __builtin_trap() /* STUB: not implemented */; }
 
-inline Point Convert(std::vector<double>&& arr, USERVER_NAMESPACE::chaotic::convert::To<Point>) {
-    return Point{arr.at(0), arr.at(1)};
-}
+inline Point Convert(std::vector<double>&& arr, USERVER_NAMESPACE::chaotic::convert::To<Point>) { __builtin_trap() /* STUB: not implemented */; }
 
-inline std::vector<double> Convert(const Point& p, USERVER_NAMESPACE::chaotic::convert::To<std::vector<double>>) {
-    return std::vector{p.lon, p.lat};
-}
+inline std::vector<double> Convert(const Point& p, USERVER_NAMESPACE::chaotic::convert::To<std::vector<double>>) { __builtin_trap() /* STUB: not implemented */; }
 
 template <typename T>
-Point Convert(const T& obj, USERVER_NAMESPACE::chaotic::convert::To<Point>) {
-    return Point{obj.lon, obj.lat};
-}
+Point Convert(const T& obj, USERVER_NAMESPACE::chaotic::convert::To<Point>) { __builtin_trap() /* STUB: not implemented */; }
 
 template <typename T>
-T Convert(const Point& p, USERVER_NAMESPACE::chaotic::convert::To<T>) {
-    return T{
-        .lon = p.lon,
-        .lat = p.lat,
-    };
-}
+T Convert(const Point& p, USERVER_NAMESPACE::chaotic::convert::To<T>) { __builtin_trap() /* STUB: not implemented */; }
 
 }  // namespace my

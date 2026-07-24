@@ -997,8 +997,6 @@ template<>
 struct fmt::formatter<ns::V1LikeTriggerRequest::Animation> {
     fmt::format_context::iterator format(const ns::V1LikeTriggerRequest::Animation&, fmt::format_context&) const;
 
-    constexpr fmt::format_parse_context::iterator parse(fmt::format_parse_context& ctx) {
-        return ctx.begin();
-    }
+    constexpr fmt::format_parse_context::iterator parse(fmt::format_parse_context& ctx) { return {}; }
 };
 

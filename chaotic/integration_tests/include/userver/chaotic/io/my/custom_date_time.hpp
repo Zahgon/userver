@@ -10,16 +10,12 @@ struct CustomDateTime {
 
     CustomDateTime(USERVER_NAMESPACE::utils::datetime::TimePointTz time_point)
         : time_point(time_point)
-    {}
+    { __builtin_trap() /* STUB: not implemented */; }
 };
 
-inline bool operator==(const CustomDateTime& lhs, const CustomDateTime& rhs) {
-    return lhs.time_point == rhs.time_point;
-}
+inline bool operator==(const CustomDateTime& lhs, const CustomDateTime& rhs) { __builtin_trap() /* STUB: not implemented */; }
 
 inline USERVER_NAMESPACE::utils::datetime::TimePointTz
-Convert(const CustomDateTime& lhs, USERVER_NAMESPACE::chaotic::convert::To<USERVER_NAMESPACE::utils::datetime::TimePointTz>) {
-    return lhs.time_point;
-}
+Convert(const CustomDateTime& lhs, USERVER_NAMESPACE::chaotic::convert::To<USERVER_NAMESPACE::utils::datetime::TimePointTz>) { __builtin_trap() /* STUB: not implemented */; }
 
 }  // namespace my

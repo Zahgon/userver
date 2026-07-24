@@ -101,8 +101,6 @@ template<>
 struct fmt::formatter<ns::Enum::Foo> {
     fmt::format_context::iterator format(const ns::Enum::Foo&, fmt::format_context&) const;
 
-    constexpr fmt::format_parse_context::iterator parse(fmt::format_parse_context& ctx) {
-        return ctx.begin();
-    }
+    constexpr fmt::format_parse_context::iterator parse(fmt::format_parse_context& ctx) { return {}; }
 };
 

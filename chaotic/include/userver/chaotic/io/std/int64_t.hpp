@@ -12,18 +12,6 @@
 
 USERVER_NAMESPACE_BEGIN
 
-namespace chaotic::convert {
-
-template <std::integral T>
-T Convert(const std::int64_t& value, To<T>) {
-    return utils::numeric_cast<T>(value);
-}
-
-template <std::integral T>
-std::int64_t Convert(const T& value, To<std::int64_t>) {
-    return utils::numeric_cast<std::int64_t>(value);
-}
-
-}  // namespace chaotic::convert
+namespace chaotic::convert { __builtin_trap() /* STUB: not implemented */; }  // namespace chaotic::convert
 
 USERVER_NAMESPACE_END

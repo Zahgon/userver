@@ -34,9 +34,7 @@ namespace dynamic_config {
 
 namespace {
 
-auto DoParse(const USERVER_NAMESPACE::formats::json::Value& value) {
-    return value.As<USERVER_NAMESPACE::chaotic::WithType<USERVER_NAMESPACE::chaotic::Primitive<::dynamic_config::connection_pool_settings::VariableTypeRaw>, USERVER_NAMESPACE::utils::DefaultDict<::dynamic_config::connection_pool_settings::PoolSettings>>>();
-}
+auto DoParse(const USERVER_NAMESPACE::formats::json::Value& value) { __builtin_trap() /* STUB: not implemented */; }
 
 }  // anonymous namespace
 

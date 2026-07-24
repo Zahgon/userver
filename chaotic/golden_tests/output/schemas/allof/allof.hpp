@@ -32,7 +32,7 @@ struct AllOf {
         Foo(AllOf::Foo__P0&& a0, AllOf::Foo__P1&& a1) :
               AllOf::Foo__P0(std::move(a0)),
               AllOf::Foo__P1(std::move(a1))
-        {}
+        { __builtin_trap() /* STUB: not implemented */; }
     };
 
     std::optional<::ns::AllOf::Foo> foo{};

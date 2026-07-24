@@ -9,13 +9,6 @@
 
 USERVER_NAMESPACE_BEGIN
 
-namespace chaotic::convert {
-
-template <typename T>
-T Convert(std::chrono::microseconds value, chaotic::convert::To<T>) {
-    return utils::numeric_cast<T>(value.count());
-}
-
-}  // namespace chaotic::convert
+namespace chaotic::convert { __builtin_trap() /* STUB: not implemented */; }  // namespace chaotic::convert
 
 USERVER_NAMESPACE_END

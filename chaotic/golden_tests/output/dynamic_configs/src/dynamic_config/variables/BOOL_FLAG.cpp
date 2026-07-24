@@ -8,9 +8,7 @@ namespace dynamic_config {
 
 namespace {
 
-auto DoParse(const USERVER_NAMESPACE::formats::json::Value& value) {
-    return value.As<USERVER_NAMESPACE::chaotic::Primitive<bool>>();
-}
+auto DoParse(const USERVER_NAMESPACE::formats::json::Value& value) { __builtin_trap() /* STUB: not implemented */; }
 
 }  // anonymous namespace
 

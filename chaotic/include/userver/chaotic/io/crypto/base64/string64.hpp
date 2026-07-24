@@ -18,12 +18,6 @@ class String64 : public USERVER_NAMESPACE::utils::StrongTypedef<String64, std::s
 
 USERVER_NAMESPACE_BEGIN
 
-namespace chaotic::convert {
-
-crypto::base64::String64 Convert(const std::string& str, chaotic::convert::To<crypto::base64::String64>);
-
-std::string Convert(const crypto::base64::String64& str64, chaotic::convert::To<std::string>);
-
-}  // namespace chaotic::convert
+namespace chaotic::convert { __builtin_trap() /* STUB: not implemented */; }  // namespace chaotic::convert
 
 USERVER_NAMESPACE_END

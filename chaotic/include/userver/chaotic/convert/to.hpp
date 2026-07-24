@@ -5,13 +5,6 @@
 
 USERVER_NAMESPACE_BEGIN
 
-namespace chaotic::convert {
-
-/// @brief Helper type for defining `Convert` functions for chaotic.
-/// @see @ref convert::ConvertTo
-template <typename T>
-struct To {};
-
-}  // namespace chaotic::convert
+namespace chaotic::convert { __builtin_trap() /* STUB: not implemented */; }  // namespace chaotic::convert
 
 USERVER_NAMESPACE_END

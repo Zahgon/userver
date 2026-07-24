@@ -298,8 +298,6 @@ template<>
 struct fmt::formatter<ns::Status> {
     fmt::format_context::iterator format(const ns::Status&, fmt::format_context&) const;
 
-    constexpr fmt::format_parse_context::iterator parse(fmt::format_parse_context& ctx) {
-        return ctx.begin();
-    }
+    constexpr fmt::format_parse_context::iterator parse(fmt::format_parse_context& ctx) { return {}; }
 };
 

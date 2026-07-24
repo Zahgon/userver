@@ -12,39 +12,6 @@
 
 USERVER_NAMESPACE_BEGIN
 
-namespace chaotic::sax {
-
-/// ADL helper for specialization via ParserOf(Type<X>)
-template <typename T>
-struct Type {};
-
-formats::json::parser::Int32Parser ParserOf(Type<std::int32_t>);
-
-formats::json::parser::Int64Parser ParserOf(Type<std::int64_t>);
-
-formats::json::parser::BoolParser ParserOf(Type<bool>);
-
-formats::json::parser::FloatParser ParserOf(Type<float>);
-
-formats::json::parser::DoubleParser ParserOf(Type<double>);
-
-formats::json::parser::StringParser ParserOf(Type<std::string>);
-
-formats::json::parser::JsonValueParser ParserOf(Type<formats::json::Value>);
-
-template <typename Array>
-requires(meta::kIsRange<Array> && !meta::kIsMap<Array>)
-auto ParserOf(Type<Array>)
-{
-    using Value = typename Array::value_type;
-    using ItemParser = decltype(ParserOf(Type<Value>{}));
-    using Parser = formats::json::parser::ArrayParser<Value, ItemParser, Array>;
-    return JoinedParser<Parser, ItemParser>{};
-}
-
-template <typename T>
-using Parser = decltype(ParserOf(Type<T>{}));
-
-}  // namespace chaotic::sax
+namespace chaotic::sax { __builtin_trap() /* STUB: not implemented */; }  // namespace chaotic::sax
 
 USERVER_NAMESPACE_END

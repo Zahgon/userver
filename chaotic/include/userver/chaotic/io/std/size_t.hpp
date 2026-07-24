@@ -11,20 +11,6 @@
 
 USERVER_NAMESPACE_BEGIN
 
-namespace chaotic::convert {
-
-template <std::integral T>
-requires(!std::is_same_v<std::size_t, std::uint64_t>)
-T Convert(const std::size_t& value, To<T>) {
-    return utils::numeric_cast<T>(value);
-}
-
-template <std::integral T>
-requires(!std::is_same_v<std::size_t, std::uint64_t>)
-std::size_t Convert(const T& value, To<std::size_t>) {
-    return utils::numeric_cast<std::size_t>(value);
-}
-
-}  // namespace chaotic::convert
+namespace chaotic::convert { __builtin_trap() /* STUB: not implemented */; }  // namespace chaotic::convert
 
 USERVER_NAMESPACE_END

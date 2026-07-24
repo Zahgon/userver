@@ -8,13 +8,6 @@
 
 USERVER_NAMESPACE_BEGIN
 
-namespace chaotic::convert {
-
-template <typename Period>
-double Convert(const std::chrono::duration<double, Period>& value, chaotic::convert::To<double>) {
-    return value.count();
-}
-
-}  // namespace chaotic::convert
+namespace chaotic::convert { __builtin_trap() /* STUB: not implemented */; }  // namespace chaotic::convert
 
 USERVER_NAMESPACE_END

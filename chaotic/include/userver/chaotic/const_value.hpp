@@ -12,9 +12,7 @@
 
 USERVER_NAMESPACE_BEGIN
 
-namespace utils {
-class StringLiteral;
-}
+namespace utils { __builtin_trap() /* STUB: not implemented */; }
 
 namespace chaotic {
 
@@ -40,31 +38,21 @@ struct ConstValue final {
     using RefValueType = std::remove_cv_t<std::remove_reference_t<decltype(Value)>>;
     using RawValueType = typename impl::ConstValueRaw<RefValueType>::type;
 
-    auto GetValue() const { return Value; }
+    auto GetValue() const { __builtin_trap() /* STUB: not implemented */; }
 
-    operator RefValueType() const { return Value; }
+    operator RefValueType() const { __builtin_trap() /* STUB: not implemented */; }
 
     bool operator==(const ConstValue&) const = default;
 };
 
 template <typename RawValue, const auto& Value>
-ConstValue<Value> Parse(const RawValue& json, formats::parse::To<ConstValue<Value>>) {
-    const auto actual = json.template As<typename ConstValue<Value>::RawValueType>();
-    if (actual != Value) {
-        chaotic::ThrowForValue(fmt::format("Invalid const value, expected='{}', actual='{}'", Value, actual), json);
-    }
-    return {};
-}
+ConstValue<Value> Parse(const RawValue& json, formats::parse::To<ConstValue<Value>>) { __builtin_trap() /* STUB: not implemented */; }
 
 template <typename RawValue, const auto& Value>
-RawValue Serialize(const ConstValue<Value>&, formats::serialize::To<RawValue>) {
-    return typename RawValue::Builder{Value}.ExtractValue();
-}
+RawValue Serialize(const ConstValue<Value>&, formats::serialize::To<RawValue>) { __builtin_trap() /* STUB: not implemented */; }
 
 template <const auto& Value>
-void WriteToStream(const ConstValue<Value>&, formats::json::StringBuilder& sw) {
-    WriteToStream(Value, sw);
-}
+void WriteToStream(const ConstValue<Value>&, formats::json::StringBuilder& sw) { __builtin_trap() /* STUB: not implemented */; }
 
 }  // namespace chaotic
 

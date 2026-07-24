@@ -11,89 +11,43 @@ namespace ns {
 Int FromJsonString(
     std::string_view json,
     USERVER_NAMESPACE::formats::parse::To<Int>)
-{
-    return USERVER_NAMESPACE::formats::json::parser::ParseToType<
-        Int,
-        USERVER_NAMESPACE::chaotic::sax::impl::RemoveUserTypeParser<
-            USERVER_NAMESPACE::chaotic::sax::Parser<Int>
-        >
-    >(json);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
-std::string ToJsonString(const Int& value) {
-    USERVER_NAMESPACE::formats::json::StringBuilder builder;
-    WriteToStream(value, builder);
-    return builder.GetString();
-}
+std::string ToJsonString(const Int& value) { __builtin_trap() /* STUB: not implemented */; }
 
-bool operator==(const Int & lhs,const Int & rhs) {
-    return true
-        && lhs.foo == rhs.foo
-    ;
-}
+bool operator==(const Int & lhs,const Int & rhs) { __builtin_trap() /* STUB: not implemented */; }
 
 USERVER_NAMESPACE::logging::LogHelper& operator<<(
     USERVER_NAMESPACE::logging::LogHelper& lh,
     const Int& value)
-{
-    return lh << ToString(USERVER_NAMESPACE::formats::json::ValueBuilder(value).ExtractValue());
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 Int Parse(
     USERVER_NAMESPACE::formats::json::Value json,
     USERVER_NAMESPACE::formats::parse::To<Int> to)
-{
-    return Parse<USERVER_NAMESPACE::formats::json::Value>(json, to);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 Int Parse(
     USERVER_NAMESPACE::formats::yaml::Value json,
     USERVER_NAMESPACE::formats::parse::To<Int> to)
-{
-    return Parse<USERVER_NAMESPACE::formats::yaml::Value>(json, to);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 Int Parse(
     USERVER_NAMESPACE::yaml_config::Value json,
     USERVER_NAMESPACE::formats::parse::To<Int> to)
-{
-    return Parse<USERVER_NAMESPACE::yaml_config::Value>(json, to);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 USERVER_NAMESPACE::formats::json::Value Serialize(
     [[maybe_unused]] const Int& value,
     USERVER_NAMESPACE::formats::serialize::To<USERVER_NAMESPACE::formats::json::Value>)
-{
-    USERVER_NAMESPACE::formats::json::ValueBuilder vb
-            = USERVER_NAMESPACE::formats::common::Type::kObject;
-    if (value.foo) {
-        vb["foo"] =
-            USERVER_NAMESPACE::chaotic::Primitive<int>{
-                *value.foo
-            };
-    }
-
-    return vb.ExtractValue();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 void WriteToStream(
     [[maybe_unused]] const Int& value,
     USERVER_NAMESPACE::formats::json::StringBuilder& sw,
     [[maybe_unused]] bool hide_brackets,
     [[maybe_unused]] std::string_view hide_field_name)
-{
-    std::optional<USERVER_NAMESPACE::formats::json::StringBuilder::ObjectGuard> guard;
-    if (!hide_brackets) {
-        guard.emplace(sw);
-    }
-
-    if (value.foo && hide_field_name != "foo") {
-        sw.Key("foo");
-        WriteToStream(USERVER_NAMESPACE::chaotic::Primitive<int>{
-            *value.foo
-        }, sw);
-    }
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 }  // namespace ns
 

@@ -7,24 +7,6 @@
 
 USERVER_NAMESPACE_BEGIN
 
-namespace ugrpc::client {
-
-template <typename T>
-Qos Convert(const T& value, chaotic::convert::To<Qos>) {
-    Qos result;
-    result.attempts = value.attempts;
-    result.timeout = value.timeout_ms;
-    return result;
-}
-
-template <typename T>
-T Convert(const Qos& value, chaotic::convert::To<T>) {
-    T result;
-    result.attempts = value.attempts;
-    result.timeout_ms = value.timeout;
-    return result;
-}
-
-}  // namespace ugrpc::client
+namespace ugrpc::client { __builtin_trap() /* STUB: not implemented */; }  // namespace ugrpc::client
 
 USERVER_NAMESPACE_END
